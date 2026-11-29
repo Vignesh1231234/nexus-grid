@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="NEXUS GRID cyberpunk city dashboard banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03040c"/>
+      <stop offset="0.55" stop-color="#071126"/>
+      <stop offset="1" stop-color="#120626"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset="0.5" stop-color="#a45cff"/>
+      <stop offset="1" stop-color="#ff2e88"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="320" rx="10"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <ellipse cx="600" cy="250" rx="520" ry="170" fill="url(#halo)">
+      <animate attributeName="rx" values="500;540;500" dur="6s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- animated perspective floor grid -->
+    <g stroke="#00e5ff" stroke-opacity="0.18" fill="none">
+      <g>
+        <path d="M0 320 L600 150 M120 320 L600 150 M240 320 L600 150 M360 320 L600 150 M480 320 L600 150 M720 320 L600 150 M840 320 L600 150 M960 320 L600 150 M1080 320 L600 150 M1200 320 L600 150"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 22; 0 0" dur="7s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <path d="M0 190 H1200 M0 225 H1200 M0 268 H1200 M0 320 H1200"/>
+        <animateTransform attributeName="transform" type="translate" values="0 -26; 0 0; 0 -26" dur="5s" repeatCount="indefinite"/>
+      </g>
+    </g>
+
+    <!-- distant skyline -->
+    <g fill="#0d2b4d" stroke="#00e5ff" stroke-opacity="0.28">
+      <rect x="40"  y="200" width="26" height="120"/>
+      <rect x="74"  y="170" width="18" height="150"/>
+      <rect x="100" y="215" width="30" height="105"/>
+      <rect x="140" y="150" width="22" height="170"/>
+      <rect x="172" y="190" width="34" height="130"/>
+      <rect x="215" y="120" width="20" height="200"/>
+      <rect x="245" y="175" width="28" height="145"/>
+      <rect x="285" y="205" width="22" height="115"/>
+      <rect x="900" y="160" width="24" height="160"/>
+      <rect x="932" y="205" width="32" height="115"/>
+      <rect x="974" y="135" width="20" height="185"/>
+      <rect x="1004" y="180" width="30" height="140"/>
+      <rect x="1044" y="115" width="22" height="205"/>
+      <rect x="1076" y="195" width="28" height="125"/>
+      <rect x="1114" y="165" width="24" height="155"/>
+      <rect x="1148" y="210" width="32" height="110"/>
+    </g>
+
+    <!-- pulsing data towers -->
+    <g fill="url(#fade)" stroke-width="1">
+      <g stroke="#00e5ff">
+        <rect x="420" y="190" width="36" height="130">
+          <animate attributeName="height" values="130;158;130" dur="3.2s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="190;162;190" dur="3.2s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="466" y="150" width="28" height="170">
+          <animate attributeName="height" values="170;140;170" dur="4.1s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="150;180;150" dur="4.1s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <g stroke="#a45cff">
+        <rect x="506" y="120" width="40" height="200">
+          <animate attributeName="height" values="200;168;200" dur="3.7s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="120;152;120" dur="3.7s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="558" y="165" width="26" height="155">
+          <animate attributeName="height" values="155;185;155" dur="2.9s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="165;135;165" dur="2.9s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <g stroke="#ff2e88">
+        <rect x="596" y="100" width="34" height="220">
+          <animate attributeName="height" values="220;180;220" dur="4.5s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="100;140;100" dur="4.5s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="642" y="160" width="28" height="160">
+          <animate attributeName="height" values="160;196;160" dur="3.4s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="160;124;160" dur="3.4s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <g stroke="#00e5ff">
+        <rect x="682" y="185" width="38" height="135">
+          <animate attributeName="height" values="135;166;135" dur="3.9s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="185;154;185" dur="3.9s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="730" y="145" width="26" height="175">
+          <animate attributeName="height" values="175;148;175" dur="3.1s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="145;172;145" dur="3.1s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+
+    <!-- travelling data packets -->
+    <g fill="#ffffff" filter="url(#glow)">
+      <circle cy="278" r="3"><animate attributeName="cx" values="0;1200" dur="3.6s" repeatCount="indefinite"/></circle>
+      <circle cy="248" r="2" fill="#ff2e88"><animate attributeName="cx" values="1200;0" dur="4.4s" repeatCount="indefinite"/></circle>
+      <circle cy="300" r="2.5" fill="#00e5ff"><animate attributeName="cx" values="0;1200" dur="2.8s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- scan sweep -->
+    <rect x="0" y="0" width="1200" height="2" fill="#00e5ff" opacity="0.5" filter="url(#soft)">
+      <animate attributeName="y" values="0;320;0" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- title -->
+    <g fill="#eaffff" filter="url(#glow)">
+      <text x="600" y="88" text-anchor="middle" font-family="Orbitron, Arial, sans-serif" font-size="48" font-weight="900" letter-spacing="10">NEXUS<tspan fill="#ff2e88">//</tspan>GRID</text>
+    </g>
+    <text x="600" y="118" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="5" fill="#6fa6bd">URBAN TELEMETRY SYSTEM · V2.4</text>
+    <g>
+      <rect x="498" y="140" width="204" height="2" fill="url(#neon)">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="600" y="170" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="3" fill="#00e5ff">
+      5,329 BUILDINGS · 16 DISTRICTS · LIVE DATA FLOW
+      <animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="0" y="0" width="1200" height="3" fill="url(#neon)"/>
+    <rect x="0" y="317" width="1200" height="3" fill="url(#neon)"/>
+    <rect x="0" y="0" width="3" height="320" fill="#00e5ff" opacity="0.5"/>
+    <rect x="1197" y="0" width="3" height="320" fill="#ff2e88" opacity="0.5"/>
+  </g>
+</svg>
